@@ -1,0 +1,22 @@
+{
+  "name": "ai-title-match",
+  "description": "Score how well each page's title matches the searches it already earns, and flag page-one results whose click-through falls below the site's own curve.",
+  "version": "0.1.0",
+  "author": {
+    "name": "SEOmator",
+    "url": "https://seomator.com"
+  },
+  "homepage": "https://github.com/seo-skills/ai-title-match-skill",
+  "repository": "https://github.com/seo-skills/ai-title-match-skill",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "titles",
+    "ctr",
+    "google-search-console",
+    "on-page"
+  ],
+  "skills": [
+    "./skills/ai-title-match"
+  ]
+}

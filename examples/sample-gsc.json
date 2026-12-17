@@ -1,0 +1,99 @@
+{
+ "rows": [
+  {
+   "page": "https://example.com/rank-tracker",
+   "query": "rank tracker",
+   "clicks": 300,
+   "impressions": 4000,
+   "position": 3.2
+  },
+  {
+   "page": "https://example.com/rank-tracker",
+   "query": "keyword rank tracker",
+   "clicks": 90,
+   "impressions": 1500,
+   "position": 4.1
+  },
+  {
+   "page": "https://example.com/rank-tracker",
+   "query": "free rank tracker tool",
+   "clicks": 20,
+   "impressions": 600,
+   "position": 6.0
+  },
+  {
+   "page": "https://example.com/blog/serp-guide",
+   "query": "google search operators",
+   "clicks": 40,
+   "impressions": 5000,
+   "position": 6.2
+  },
+  {
+   "page": "https://example.com/blog/serp-guide",
+   "query": "search operators list",
+   "clicks": 15,
+   "impressions": 2000,
+   "position": 7.0
+  },
+  {
+   "page": "https://example.com/blog/serp-guide",
+   "query": "serp features",
+   "clicks": 10,
+   "impressions": 800,
+   "position": 9.0
+  },
+  {
+   "page": "https://example.com/meta-tags-checker",
+   "query": "meta tags checker",
+   "clicks": 10,
+   "impressions": 3000,
+   "position": 3.0
+  },
+  {
+   "page": "https://example.com/meta-tags-checker",
+   "query": "check meta tags",
+   "clicks": 4,
+   "impressions": 1200,
+   "position": 4.0
+  },
+  {
+   "page": "https://example.com/pricing",
+   "query": "example pricing",
+   "clicks": 200,
+   "impressions": 900,
+   "position": 1.0
+  },
+  {
+   "page": "https://example.com/about",
+   "query": "example company",
+   "clicks": 150,
+   "impressions": 700,
+   "position": 1.4
+  },
+  {
+   "page": "https://example.com/blog/x",
+   "query": "seo audit checklist",
+   "clicks": 120,
+   "impressions": 1500,
+   "position": 2.0
+  },
+  {
+   "page": "https://example.com/what-is-a-backlink",
+   "query": "what is a backlink",
+   "clicks": 4,
+   "impressions": 6000,
+   "position": 5.1
+  },
+  {
+   "page": "https://example.com/blog/rank-tracking-tips",
+   "query": "rank tracker",
+   "clicks": 12,
+   "impressions": 1400,
+   "position": 8.3
+  }
+ ],
+ "period": {
+  "start": "2026-09-06",
+  "end": "2026-12-04"
+ }
+}
