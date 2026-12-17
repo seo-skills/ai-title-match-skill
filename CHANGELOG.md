@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- README rewritten for search: a keyword-led title, a short answer up top, question-shaped
+  sections, an FAQ and links to the other SEOmator skills.
+
 ## [0.1.0] - 2026-12-17
 
 ### Added
